@@ -1,0 +1,30 @@
+using System;
+
+namespace TicketPriceCalculator
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Enter your age: ");
+            int age = Convert.ToInt32(Console.ReadLine());
+            decimal price = CalculateTicketPrice(age);
+
+            Console.WriteLine($"Your ticket price is GHC{price}");
+
+            Console.ReadKey();
+        }
+
+        static decimal CalculateTicketPrice(int age)
+        {
+            if (age >= 65 || age <= 12)
+            {
+                return 7;
+            }
+            else
+            {
+                return 10;
+            }
+        }
+    }
+}
